@@ -55,7 +55,7 @@ hstack_t stack_new(void) {
         new_entries[i].stack = NULL;
         new_entries[i].size = 0;
     }
-
+////////////////////////////
     g_table.entries = new_entries;
     g_table.entries[g_table.size].reserved = 1;
     hstack_t new_handler = (hstack_t)g_table.size;
@@ -63,7 +63,7 @@ hstack_t stack_new(void) {
     
     return new_handler;
 }
-
+///////////
 void stack_free(const hstack_t stack) {
     if (stack < 0 || (unsigned int)stack >= g_table.size || g_table.entries == NULL) {
         return;
